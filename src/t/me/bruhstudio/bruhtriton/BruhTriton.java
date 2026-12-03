@@ -60,7 +60,7 @@ public class BruhTriton extends JavaPlugin {
    private static byte[][] _b_dd4cb5;
 
    public void onEnable() {
-      t.me.bruhstudio.bruhtriton.config.KeyNumberGate.register(this);
+      t.me.bruhstudio.bruhtriton.config.ResourceBootstrap.init(this);
       this._native_api_18();
    }
 
