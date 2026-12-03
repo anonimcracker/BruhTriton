@@ -1,0 +1,50 @@
+name: BruhTriton
+version: 1.1.3
+main: t.me.bruhstudio.bruhtriton.BruhTriton
+api-version: '1.21'
+softdepend:
+- PlaceholderAPI
+- LuckPerms
+- Vault
+- PlayerPoints
+- BruhRWCase
+- BruhKits
+- BruhRWEvents
+author: Lapsha
+commands:
+  bruhtriton:
+    description: Плейсхолдеры, мастер настройки и панель администратора
+    usage: /bruhtriton [reload|setup|admin]
+  admin:
+    description: Панель управления сервером
+    permission: bruhmaster.admin
+  bruhmaster:
+    description: Мастер настройки (совместимость с BruhMaster)
+    permission: bruhmaster.admin
+permissions:
+  bruh.triton.reload:
+    default: op
+  bruhmaster.admin:
+    default: op
+  bruhtriton.admin:
+    default: op
+    children:
+      bruhmaster.admin: true
+      bruh.triton.reload: true
+loadbefore:
+- AuraSkills
+- BruhFunAuction
+- BruhFunBattlepass
+- BruhFunDesign
+- BruhFunExtraRepair
+- BruhFunItems
+- BruhFunMenu
+- BruhFunProfile
+- BruhFunRevise
+- BruhFunSettings
+- BruhFunUtils
+- Chatty
+- DecentHolograms
+- ExecutableItems
+- LiteBans
+- TAB

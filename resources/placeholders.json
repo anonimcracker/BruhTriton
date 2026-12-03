@@ -1,0 +1,830 @@
+{
+  "items": [
+    {
+      "key": "brand.name",
+      "type": "text",
+      "languages": {
+        "ru_RU": "AuxTime"
+      }
+    },
+    {
+      "key": "link.website",
+      "type": "text",
+      "languages": {
+        "ru_RU": "AuxTime.su"
+      }
+    },
+    {
+      "key": "link.telegram",
+      "type": "text",
+      "languages": {
+        "ru_RU": "t.me/auxtimesu"
+      }
+    },
+    {
+      "key": "brand.name.colored",
+      "type": "text",
+      "languages": {
+        "ru_RU": "&6[lang]brand.name[/lang]"
+      }
+    },
+    {
+      "key": "brand.name.upper",
+      "type": "text",
+      "languages": {
+        "ru_RU": "AUXTIME"
+      },
+      "binding": {
+        "field": "name",
+        "mode": "value",
+        "case": "upper",
+        "template": "AUXTIME"
+      }
+    },
+    {
+      "key": "brand.name.bold",
+      "type": "text",
+      "languages": {
+        "ru_RU": "&6&l[lang]brand.name[/lang]"
+      }
+    },
+    {
+      "key": "brand.prefix",
+      "type": "text",
+      "languages": {
+        "ru_RU": "&6[lang]brand.name[/lang] &7»"
+      }
+    },
+    {
+      "key": "brand.prefix.bold",
+      "type": "text",
+      "languages": {
+        "ru_RU": "&6&l[lang]brand.name[/lang] &7»"
+      }
+    },
+    {
+      "key": "site.domain",
+      "type": "text",
+      "languages": {
+        "ru_RU": "AuxTime.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "AuxTime.su"
+      }
+    },
+    {
+      "key": "site.domain.lower",
+      "type": "text",
+      "languages": {
+        "ru_RU": "auxtime.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "lower",
+        "template": "auxtime.su"
+      }
+    },
+    {
+      "key": "site.domain.upper",
+      "type": "text",
+      "languages": {
+        "ru_RU": "AUXTIME.SU"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "upper",
+        "template": "AUXTIME.SU"
+      }
+    },
+    {
+      "key": "site.www",
+      "type": "text",
+      "languages": {
+        "ru_RU": "[lang]site.domain.lower[/lang]"
+      }
+    },
+    {
+      "key": "site.url",
+      "type": "text",
+      "languages": {
+        "ru_RU": "https://auxtime.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "url",
+        "case": "keep",
+        "template": "https://auxtime.su"
+      }
+    },
+    {
+      "key": "server.address",
+      "type": "text",
+      "languages": {
+        "ru_RU": "localhost:25601"
+      }
+    },
+    {
+      "key": "link.telegram.mc",
+      "type": "text",
+      "languages": {
+        "ru_RU": "t.me/auxtimesu"
+      },
+      "binding": {
+        "field": "telegram",
+        "mode": "value",
+        "case": "keep",
+        "template": "t.me/auxtimesu"
+      }
+    },
+    {
+      "key": "link.discord",
+      "type": "text",
+      "languages": {
+        "ru_RU": "dsc.gg/auxtime"
+      }
+    },
+    {
+      "key": "link.vk",
+      "type": "text",
+      "languages": {
+        "ru_RU": ""
+      }
+    },
+    {
+      "key": "link.telegram.reward",
+      "type": "text",
+      "languages": {
+        "ru_RU": ""
+      }
+    },
+    {
+      "key": "message.buy",
+      "type": "text",
+      "languages": {
+        "ru_RU": "&f"
+      }
+    },
+    {
+      "key": "message.fix",
+      "type": "text",
+      "languages": {
+        "ru_RU": "&f"
+      }
+    },
+    {
+      "key": "brand.name.lower",
+      "type": "text",
+      "languages": {
+        "ru_RU": "auxtime"
+      },
+      "binding": {
+        "field": "name",
+        "mode": "value",
+        "case": "lower",
+        "template": "auxtime"
+      }
+    },
+    {
+      "key": "brand.variant.3a5c0a418f",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux</gradient><gradient:#FF3D00:#FF4D00>Time</gradient><gradient:#FF3300:#FF0000>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux</gradient><gradient:#FF3D00:#FF4D00>Time</gradient><gradient:#FF3300:#FF0000>.su"
+      }
+    },
+    {
+      "key": "brand.variant.b082d98159",
+      "type": "text",
+      "languages": {
+        "ru_RU": "A&#FF1700u&#FF2D00x&#FF4400T&#FF5B00im&#FF4400e&#FF2D00.&#FF1700s&#FF0000u"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "A&#FF1700u&#FF2D00x&#FF4400T&#FF5B00im&#FF4400e&#FF2D00.&#FF1700s&#FF0000u"
+      }
+    },
+    {
+      "key": "brand.variant.0b6a65dc59",
+      "type": "text",
+      "languages": {
+        "ru_RU": "A&#FF5B00u&#FF4F00x&#FF4400T&#FF3900i&#FF2D00m&#FF2200e&#FF1700.&#FF0B00s&#FF0000u"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "A&#FF5B00u&#FF4F00x&#FF4400T&#FF3900i&#FF2D00m&#FF2200e&#FF1700.&#FF0B00s&#FF0000u"
+      }
+    },
+    {
+      "key": "brand.variant.8dbb3869c5",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux&fTime&#FF0000.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux&fTime&#FF0000.su"
+      }
+    },
+    {
+      "key": "brand.variant.2fb7d73e37",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#D51515>Time<#C3C3A9>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#D51515>Time<#C3C3A9>.su"
+      }
+    },
+    {
+      "key": "brand.variant.67687f374b",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#C3C3A9>Time<#D51515>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#C3C3A9>Time<#D51515>.su"
+      }
+    },
+    {
+      "key": "brand.variant.415e8e685f",
+      "type": "text",
+      "languages": {
+        "ru_RU": "AuxTime.%bruhfunsettings_theme_highlight_or_ffff00%su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "AuxTime.%bruhfunsettings_theme_highlight_or_ffff00%su"
+      }
+    },
+    {
+      "key": "brand.variant.4161f8ef21",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#CCCCCC>Time<#666666>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#CCCCCC>Time<#666666>.su"
+      }
+    },
+    {
+      "key": "brand.variant.58e9866c19",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#666666>Time<#CCCCCC>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#666666>Time<#CCCCCC>.su"
+      }
+    },
+    {
+      "key": "brand.variant.e864d1ce7e",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#F6F4EF>Time<#F5F5F5>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#F6F4EF>Time<#F5F5F5>.su"
+      }
+    },
+    {
+      "key": "brand.variant.659ce9a4cd",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#F5F5F5>Time<#F6F4EF>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#F5F5F5>Time<#F6F4EF>.su"
+      }
+    },
+    {
+      "key": "brand.variant.cb5092b5ab",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFEBCC>Time<#995C00>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFEBCC>Time<#995C00>.su"
+      }
+    },
+    {
+      "key": "brand.variant.f46c3d4c16",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#995C00>Time<#FFEBCC>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#995C00>Time<#FFEBCC>.su"
+      }
+    },
+    {
+      "key": "brand.variant.e9af927ce0",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#E3CCFF>Time<#9D4DFF>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#E3CCFF>Time<#9D4DFF>.su"
+      }
+    },
+    {
+      "key": "brand.variant.e92502dd96",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#9D4DFF>Time<#E3CCFF>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#9D4DFF>Time<#E3CCFF>.su"
+      }
+    },
+    {
+      "key": "brand.variant.2efbf36a93",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFCCEB>Time<#FF3DB4>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFCCEB>Time<#FF3DB4>.su"
+      }
+    },
+    {
+      "key": "brand.variant.c76f48d0a1",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FF3DB4>Time<#FFCCEB>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FF3DB4>Time<#FFCCEB>.su"
+      }
+    },
+    {
+      "key": "brand.variant.fb81542b42",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#B3C6FF>Time<#3366FF>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#B3C6FF>Time<#3366FF>.su"
+      }
+    },
+    {
+      "key": "brand.variant.96143033bd",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#3366FF>Time<#B3C6FF>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#3366FF>Time<#B3C6FF>.su"
+      }
+    },
+    {
+      "key": "brand.variant.36b79a9d08",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#CCF5FF>Time<#00CCFF>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#CCF5FF>Time<#00CCFF>.su"
+      }
+    },
+    {
+      "key": "brand.variant.a5d132582b",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#00CCFF>Time<#CCF5FF>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#00CCFF>Time<#CCF5FF>.su"
+      }
+    },
+    {
+      "key": "brand.variant.30d7bc6b82",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#E6FFCC>Time<#66FF33>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#E6FFCC>Time<#66FF33>.su"
+      }
+    },
+    {
+      "key": "brand.variant.6da972807e",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#66FF33>Time<#E6FFCC>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#66FF33>Time<#E6FFCC>.su"
+      }
+    },
+    {
+      "key": "brand.variant.8b882f97a7",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFF5CC>Time<#FFCC00>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFF5CC>Time<#FFCC00>.su"
+      }
+    },
+    {
+      "key": "brand.variant.3c62084256",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFCC00>Time<#FFF5CC>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFCC00>Time<#FFF5CC>.su"
+      }
+    },
+    {
+      "key": "brand.variant.031525108d",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFE9CC>Time<#FF6600>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFE9CC>Time<#FF6600>.su"
+      }
+    },
+    {
+      "key": "brand.variant.65314b2155",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FF6600>Time<#FFE9CC>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FF6600>Time<#FFE9CC>.su"
+      }
+    },
+    {
+      "key": "brand.variant.85f3b18625",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFD6CC>Time<#FF1A1A>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFD6CC>Time<#FF1A1A>.su"
+      }
+    },
+    {
+      "key": "brand.variant.4aa14fdb98",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FF1A1A>Time<#FFD6CC>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FF1A1A>Time<#FFD6CC>.su"
+      }
+    },
+    {
+      "key": "brand.variant.48ceeeea89",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFFFE6>Time<#FF0000>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFFFE6>Time<#FF0000>.su"
+      }
+    },
+    {
+      "key": "brand.variant.dbb7186d9f",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux</gradient><gradient:#FF1E00:#FF1400>Tim</gradient><#FF2900>e<white><gradient:#FF3300:#FF5B00>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux</gradient><gradient:#FF1E00:#FF1400>Tim</gradient><#FF2900>e<white><gradient:#FF3300:#FF5B00>.su"
+      }
+    },
+    {
+      "key": "brand.variant.7134b522ec",
+      "type": "text",
+      "languages": {
+        "ru_RU": "A&#FF5700u&#FF5200x&#FF1E00T&#FF1700i&#FF1100m&#FF0A00e&#FF3300.&#FF4700s&#FF5B00u"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "A&#FF5700u&#FF5200x&#FF1E00T&#FF1700i&#FF1100m&#FF0A00e&#FF3300.&#FF4700s&#FF5B00u"
+      }
+    },
+    {
+      "key": "brand.variant.e75dbfefbe",
+      "type": "text",
+      "languages": {
+        "ru_RU": "A&#FF0500u&#FF0900x&#FF3D00T&#FF4000i&#FF4200m&#FF4500e&#FF3300.&#FF1A00s&#FF0000u"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "A&#FF0500u&#FF0900x&#FF3D00T&#FF4000i&#FF4200m&#FF4500e&#FF3300.&#FF1A00s&#FF0000u"
+      }
+    },
+    {
+      "key": "brand.variant.ea5be81752",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux&f&lTime&7.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux&f&lTime&7.su"
+      }
+    },
+    {
+      "key": "brand.variant.a86143d66f",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux&f&LTime"
+      },
+      "binding": {
+        "field": "name",
+        "mode": "value",
+        "case": "keep",
+        "template": "Aux&f&LTime"
+      }
+    },
+    {
+      "key": "brand.variant.c4985d767b",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFFFE6>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFFFE6>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "brand.variant.afdd49e46f",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#C3C3A9>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#C3C3A9>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "brand.variant.a7025fc2a5",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFD6CC>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFD6CC>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "brand.variant.27e1cb2451",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFE9CC>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFE9CC>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "brand.variant.a27954a6fd",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFF5CC>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFF5CC>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "brand.variant.ae763a39dd",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#E6FFCC>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#E6FFCC>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "brand.variant.c9aa99f201",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#CCF5FF>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#CCF5FF>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "brand.variant.1759766e22",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#B3C6FF>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#B3C6FF>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "brand.variant.1faf909cc8",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFCCEB>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFCCEB>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "brand.variant.d9f3887a1a",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#E3CCFF>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#E3CCFF>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "brand.variant.f93453d834",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#FFEBCC>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#FFEBCC>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "brand.variant.c30c2a9c61",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#F6F4EF>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#F6F4EF>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "brand.variant.4fe54a4fae",
+      "type": "text",
+      "languages": {
+        "ru_RU": "Aux<#CCCCCC>Time</b><gray>.su"
+      },
+      "binding": {
+        "field": "website",
+        "mode": "host",
+        "case": "keep",
+        "template": "Aux<#CCCCCC>Time</b><gray>.su"
+      }
+    },
+    {
+      "key": "link.telegram.url",
+      "type": "text",
+      "languages": {
+        "ru_RU": "https://t.me/auxtimesu"
+      },
+      "binding": {
+        "field": "telegram",
+        "mode": "url",
+        "case": "keep",
+        "template": "https://t.me/auxtimesu"
+      }
+    }
+  ]
+}

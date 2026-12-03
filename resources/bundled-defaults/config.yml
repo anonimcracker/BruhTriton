@@ -1,0 +1,66 @@
+# BruhTriton: встроенный BruhMaster. Команды интеграций выполняются с правами консоли.
+settings:
+  reminder-minutes: 15
+  clear-entities-radius: 250
+  restart-command: "restart"
+  # Укажите свою команду вайпа. Пустая строка отключает кнопку.
+  wipe-command: ""
+integrations:
+  case-give: "bruhrwcase:case give {player} {case} {amount}"
+  money-give: "essentials:eco give {player} {amount}"
+  riliks-give: "playerpoints:points give {player} {amount}"
+  privilege-give: "luckperms:lp user {player} parent set {group}"
+  privilege-prefix: 'luckperms:lp group {group} meta setprefix 100 "{prefix}"'
+  privilege-info: "luckperms:lp group {group} info"
+  kit-give: "bruhkits:bruhkits give {player} {kit}"
+  event-start: "bruhrwevents:contest start {event}"
+  event-stop: "bruhrwevents:contest stop"
+  event-info: "bruhrwevents:contest info"
+  event-reload: "bruhrwevents:contest reload"
+# При наличии BruhRWEvents список считывается из его конфигурации, секция events.
+events:
+  move:
+    display: "Шаги"
+    material: LEATHER_BOOTS
+  blocks:
+    display: "Добыча блоков"
+    material: DIAMOND_PICKAXE
+  eat:
+    display: "Еда"
+    material: GOLDEN_APPLE
+  damage:
+    display: "Урон"
+    material: DIAMOND_SWORD
+  craft:
+    display: "Крафт"
+    material: CRAFTING_TABLE
+cases:
+  donate: "Кейс с привилегиями"
+  money: "Кейс с монетами"
+  riliks: "Кейс с риликами"
+  sdonate: "Средний донат-кейс"
+  legendary: "Легендарный кейс"
+  kits: "Кейс с наборами"
+  halloween: "Хэллоуинский кейс"
+privileges:
+  admin:
+    display: "ADMIN"
+    prefix: "&c&lADMIN &f"
+  moder:
+    display: "MODER"
+    prefix: "&d&lMODER &f"
+  helper:
+    display: "HELPER"
+    prefix: "&b&lHELPER &f"
+kits: [start, dhelper, dmoder, dadmin]
+# Основные ключи мастера. Цветные названия, префиксы, домены и упоминания
+# прежних значений во всём словаре обновляются вместе с ними.
+# Пропущенные поля сохраняют прежние значения.
+setup-placeholders:
+  name: brand.name
+  website: link.website
+  telegram: link.telegram
+  address: server.address
+  discord: link.discord
+  vk: link.vk
+  telegram-reward: link.telegram.reward
